@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beauty Agenda</title>
+
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header>
+    <h1>Beauty Agenda</h1>
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#agendamento">Agendamento</a>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <h2>Seu horário de beleza em poucos cliques</h2>
+    <p>Agende cabelo, unhas, maquiagem e muito mais.</p>
+</section>
+
+<section id="servicos">
+    <h2>Nossos Serviços</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Corte Feminino a partir</h3>
+            <p>R$ 50,00</p>
+        </div>
+
+        <div class="card">
+            <h3>Escova a partir</h3>
+            <p>R$ 40,00</p>
+        </div>
+
+        <div class="card">
+            <h3>Manicure a partir</h3>
+            <p>R$ 35,00</p>
+        </div>
+
+        <div class="card">
+            <h3>Maquiagem a partir</h3>
+            <p>R$ 80,00</p>
+        </div>
+    </div>
+</section>
+
+<section id="agendamento">
+
+<h2>Agendar Horário</h2>
+
+<form id="formAgendamento">
+
+<input
+type="text"
+placeholder="Nome"
+required>
+
+<input
+type="tel"
+placeholder="Telefone"
+required>
+
+<select required>
+<option value="">Escolha um serviço</option>
+<option>Corte Feminino</option>
+<option>Escova</option>
+<option>Manicure</option>
+<option>Maquiagem</option>
+</select>
+
+<input
+type="date"
+required>
+
+<input
+type="time"
+required>
+
+<button type="submit">
+Agendar
+</button>
+
+</form>
+
+<div id="mensagem"></div>
+
+</section>
+
+<script src="./projetosalao.html"></script>
+
+</body>
+</html>
